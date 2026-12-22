@@ -18,8 +18,8 @@ The model signal uses the probability-weighted value (25% bear, 50% base, 25% bu
 
 ## Key findings
 
-- **Alphabet:** The price implies 4.3% terminal growth against my 3.25%. The decision depends on how the scenarios are weighted.
-- **Nvidia:** No terminal growth rate of −5% or higher reproduces the price, so the market is assuming a much weaker long-run path than my forecast.
+- **Alphabet:** The price implies 4.3% terminal growth against a base case of 3.25%. The decision depends on how the scenarios are weighted.
+- **Nvidia:** No terminal growth rate of −5% or higher reproduces the price, so the market is assuming a much weaker long-run path than the base forecast.
 - **Take-Two:** 1 of 25 tested combinations land above the price, even with a large GTA VI year in the forecast.
 
 ## Download the workbooks
