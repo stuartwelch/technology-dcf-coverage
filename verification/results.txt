@@ -1,0 +1,12 @@
+GOOGL_DCF.xlsx WACC rebuilt 10.2124% | workbook 10.2124%
+   Bear  rebuilt $96.8967 | workbook $96.8967 | difference -0.000000
+   Base  rebuilt $245.3433 | workbook $245.3433 | difference -0.000000
+   Bull  rebuilt $397.3305 | workbook $397.3305 | difference -0.000000
+NVDA_DCF.xlsx WACC rebuilt 15.4962% | workbook 15.4962%
+   Bear  rebuilt $91.3165 | workbook $91.3165 | difference -0.000000
+   Base  rebuilt $231.3892 | workbook $231.3892 | difference +0.000000
+   Bull  rebuilt $408.7493 | workbook $408.7493 | difference -0.000000
+TTWO_DCF.xlsx WACC rebuilt 8.4496% | workbook 8.4496%
+   Bear  rebuilt $72.2994 | workbook $72.2994 | difference -0.000000
+   Base  rebuilt $145.7460 | workbook $145.7460 | difference -0.000000
+   Bull  rebuilt $246.8272 | workbook $246.8272 | difference +0.000000
