@@ -2,7 +2,7 @@
 
 The same 10-year DCF framework applied to an advertising and cloud platform, a chip designer and a game publisher.
 
-**[Project page](https://stuartwelch52.github.io/projects/technology-dcf.html)** | **[Portfolio](https://stuartwelch52.github.io/)** | **[Methodology](METHODOLOGY.md)** | **[Data sources](DATA_SOURCES.md)** | **[Verification](VERIFICATION.md)**
+**[Project page](https://stuartwelch.github.io/projects/technology-dcf.html)** | **[Portfolio](https://stuartwelch.github.io/)** | **[Methodology](METHODOLOGY.md)** | **[Data sources](DATA_SOURCES.md)** | **[Verification](VERIFICATION.md)**
 
 ## Summary
 
@@ -26,9 +26,9 @@ The model signal uses the probability-weighted value (25% bear, 50% base, 25% bu
 
 | File | Contents |
 |---|---|
-| [GOOGL_DCF.xlsx](https://github.com/Stuartwelch52/technology-dcf-coverage/raw/main/workbooks/GOOGL_DCF.xlsx) | Alphabet DCF |
-| [NVDA_DCF.xlsx](https://github.com/Stuartwelch52/technology-dcf-coverage/raw/main/workbooks/NVDA_DCF.xlsx) | Nvidia DCF |
-| [TTWO_DCF.xlsx](https://github.com/Stuartwelch52/technology-dcf-coverage/raw/main/workbooks/TTWO_DCF.xlsx) | Take-Two DCF |
+| [GOOGL_DCF.xlsx](https://github.com/stuartwelch/technology-dcf-coverage/raw/main/workbooks/GOOGL_DCF.xlsx) | Alphabet DCF |
+| [NVDA_DCF.xlsx](https://github.com/stuartwelch/technology-dcf-coverage/raw/main/workbooks/NVDA_DCF.xlsx) | Nvidia DCF |
+| [TTWO_DCF.xlsx](https://github.com/stuartwelch/technology-dcf-coverage/raw/main/workbooks/TTWO_DCF.xlsx) | Take-Two DCF |
 
 ## Screenshots
 
@@ -60,6 +60,6 @@ The model signal uses the probability-weighted value (25% bear, 50% base, 25% bu
 
 ## About
 
-Built by Stuart Welch. [LinkedIn](https://www.linkedin.com/in/stuartwwelch/) | [Portfolio](https://stuartwelch52.github.io/)
+Built by Stuart Welch. [LinkedIn](https://www.linkedin.com/in/stuartwwelch/) | [Portfolio](https://stuartwelch.github.io/)
 
 Educational analysis based on public information. Not investment advice. Results are dated and depend on the assumptions shown.
